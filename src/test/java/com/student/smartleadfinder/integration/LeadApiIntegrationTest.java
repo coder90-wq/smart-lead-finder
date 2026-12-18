@@ -1,5 +1,8 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.integration;
 
+import com.student.smartleadfinder.dto.LeadRequest;
+import com.student.smartleadfinder.dto.LeadResponse;
+import com.student.smartleadfinder.repository.LeadRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

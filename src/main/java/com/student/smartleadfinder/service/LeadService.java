@@ -1,5 +1,10 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.service;
 
+import com.student.smartleadfinder.dto.LeadRequest;
+import com.student.smartleadfinder.dto.LeadResponse;
+import com.student.smartleadfinder.entity.Lead;
+import com.student.smartleadfinder.exception.DuplicateLeadException;
+import com.student.smartleadfinder.repository.LeadRepository;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.jpa.domain.Specification;
 import org.springframework.http.HttpStatus;
@@ -7,7 +12,6 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 import java.util.*;
-import java.util.regex.Pattern;
 
 @Service
 public class LeadService {

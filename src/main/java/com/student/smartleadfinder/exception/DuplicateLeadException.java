@@ -1,2 +1,2 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.exception;
 public class DuplicateLeadException extends RuntimeException { public DuplicateLeadException(String email){super("A lead with email '"+email+"' already exists.");} }

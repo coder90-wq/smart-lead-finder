@@ -1,5 +1,7 @@
 package com.student.smartleadfinder.config;
-import com.student.smartleadfinder.lead.*;
+import com.student.smartleadfinder.entity.Lead;
+import com.student.smartleadfinder.repository.LeadRepository;
+import com.student.smartleadfinder.service.LeadScoringService;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Component;

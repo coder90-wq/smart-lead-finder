@@ -29,7 +29,7 @@ See [Project Documentation](docs/PROJECT_DOCUMENTATION.md) for the architecture,
 
 ## Architecture
 
-`lead/LeadController` exposes REST endpoints; `LeadService` handles validation-adjacent business rules, normalization, filtering and export; `LeadRepository` persists JPA entities; `LeadScoringService` owns the transparent rubric. `LeadRequest` and `LeadResponse` keep API payloads separate from the entity. `ApiExceptionHandler` returns useful validation and duplicate errors. The React app calls the backend directly; CORS is configured for localhost Vite.
+`controller/LeadController` exposes REST endpoints; `service/LeadService` handles normalization, filtering and export; `repository/LeadRepository` persists `entity/Lead`; and `service/LeadScoringService` owns the transparent rubric. `dto/LeadRequest` and `dto/LeadResponse` keep API payloads separate from the entity. `exception/ApiExceptionHandler` returns useful validation and duplicate errors. The React app calls the backend directly; CORS is configured for localhost Vite.
 
 ### Scoring rubric
 

@@ -1,5 +1,4 @@
-package com.student.smartleadfinder.config;
-import com.student.smartleadfinder.lead.DuplicateLeadException;
+package com.student.smartleadfinder.exception;
 import org.springframework.http.*;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.*;

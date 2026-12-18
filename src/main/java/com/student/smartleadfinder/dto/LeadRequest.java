@@ -1,4 +1,4 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.dto;
 
 import jakarta.validation.constraints.*;
 

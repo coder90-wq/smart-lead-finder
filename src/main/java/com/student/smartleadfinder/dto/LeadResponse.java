@@ -1,4 +1,6 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.dto;
+
+import com.student.smartleadfinder.entity.Lead;
 
 import java.time.LocalDateTime;
 

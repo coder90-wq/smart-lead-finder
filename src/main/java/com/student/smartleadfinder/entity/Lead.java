@@ -1,4 +1,4 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;

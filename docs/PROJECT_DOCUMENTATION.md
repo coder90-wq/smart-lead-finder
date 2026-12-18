@@ -38,6 +38,19 @@ flowchart LR
     C --> E[Validation and API errors]
 ```
 
+Backend package layout:
+
+```text
+com.student.smartleadfinder
+├── config        WebConfig, DemoData
+├── controller    LeadController
+├── dto           LeadRequest, LeadResponse
+├── entity        Lead
+├── exception     ApiExceptionHandler, DuplicateLeadException
+├── repository    LeadRepository
+└── service       LeadService, LeadScoringService
+```
+
 Backend responsibilities:
 
 - `LeadController`: HTTP routes and response codes.

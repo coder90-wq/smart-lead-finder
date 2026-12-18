@@ -1,4 +1,8 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.service;
+import com.student.smartleadfinder.dto.LeadRequest;
+import com.student.smartleadfinder.entity.Lead;
+import com.student.smartleadfinder.exception.DuplicateLeadException;
+import com.student.smartleadfinder.repository.LeadRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.data.jpa.domain.Specification;
 import java.util.Optional;

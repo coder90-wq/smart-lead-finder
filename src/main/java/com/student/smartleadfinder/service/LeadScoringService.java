@@ -1,4 +1,4 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.service;
 
 import org.springframework.stereotype.Service;
 import java.util.Locale;

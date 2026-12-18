@@ -1,6 +1,9 @@
-package com.student.smartleadfinder.lead;
+package com.student.smartleadfinder.controller;
 
 import jakarta.validation.Valid;
+import com.student.smartleadfinder.dto.LeadRequest;
+import com.student.smartleadfinder.dto.LeadResponse;
+import com.student.smartleadfinder.service.LeadService;
 import org.springframework.http.*;
 import org.springframework.web.bind.annotation.*;
 import java.nio.charset.StandardCharsets;
